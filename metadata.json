@@ -1,0 +1,6 @@
+{
+  "name": "Eduque",
+  "description": "Sistema de Gestão Educacional completo para controle e administração de instituições de ensino privado, incluindo controle de alunos, professores, turmas, aulas e relatórios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
